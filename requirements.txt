@@ -1,0 +1,8 @@
+streamlit>=1.37
+numpy
+librosa
+scipy
+sounddevice
+pyserial
+python-dotenv
+twilio
